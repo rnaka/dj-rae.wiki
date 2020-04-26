@@ -1,4 +1,7 @@
-# To install from GitHub
+# Table of Contents
+1. [Installation](#Installation)
+
+## Installation
 
 1. Clone the repo from <a href=https://github.com/rnaka/dj-rae>github</a> and save it somewhere accessible for you to reach easily
 
