@@ -59,7 +59,7 @@ Note: You must reload the extension (click the ↻) after every time you update 
 
 This section briefly goes over the different buttons and features found throughout the application.
 
-### Homepage
+**Homepage**
 
 <img src="https://i.ibb.co/vhYzwMn/Screen-Shot-2020-04-26-at-10-24-46-AM.png" width="200" height="300">
 
@@ -71,19 +71,13 @@ This section briefly goes over the different buttons and features found througho
 
 4. About Crave - This button will take the user to the "About" page, which describes the app and provides a brief description of how to use the application. 
 
-### Wishlist Page
+**Wishlist Page**
 
 <img src="https://i.ibb.co/hYTNcGx/Screen-Shot-2020-04-26-at-10-27-27-AM.png" width="400" height="300">
 
 1. Name of the Wishlist - This section will let users see the name of their wishlist
 2. Search Bar - This will allow users to quickly search for a specific item
-3. Sort By - This will allow users to quickly sort their wishlist with the following parameters:
-  a. Date Added (First to Last)
-  b. Date Added (Last to First)
-  c. Price (Low to High)
-  d. Price (High to Low)
-  e. Title, Alphabetically
-
+3. Sort By - This will allow users to quickly sort their wishlist with the different parameters
 4. Email List - This will allow users to email their list to another person.
 5. Edit - This button allows the user to manually edit any information regarding an item.
 6. Delete - This button allows the user to delete an item from the wishlist
