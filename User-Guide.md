@@ -2,7 +2,7 @@
 
 1. Clone the repo from <a href=https://github.com/rnaka/dj-rae>github</a> and save it somewhere accessible for you to reach easily
 
-<img src="https://i.ibb.co/dgQRRdS/Screen-Shot-2020-04-26-at-9-17-52-AM.png" alt="repo" width="300" height="200">
+<img src="https://i.ibb.co/dgQRRdS/Screen-Shot-2020-04-26-at-9-17-52-AM.png" alt="repo" width="400" height="300">
 
 2. Open Chrome and go to chrome://extensions/
 
