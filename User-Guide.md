@@ -1,8 +1,8 @@
 # Table of Contents
 1. [Installation](#Installation)
 2. [Authentication](#Authentication)
-3. [Navigation] (#)
-4. [Create a Wishlist] (#Create A Wishlist)
+3. [Navigation] (#Navigation)
+4. [Create a Wishlist] (#Create)
 5. [View Wishlist] (#)
 6. [Add an Item] (#)
 7. [Delete an Item] (#)
