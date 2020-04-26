@@ -32,7 +32,7 @@ Note: You must reload the extension (click the ↻) after every time you update 
 
 1. When using crave for the first time, a Google Authentication page will pop up that will require you to log in to your google account.
 
-<img src="https://i.ibb.co/KDypL9r/Screen-Shot-2020-04-26-at-9-52-04-AM.png" width="400" height="300">
+<img src="https://i.ibb.co/KDypL9r/Screen-Shot-2020-04-26-at-9-52-04-AM.png" width="200" height="300">
 
 2. After logging in to your Google account, an alert will pop up warning the user that the app isn't verified. (See Security Notes for details). Click on "Advanced".
 
@@ -40,7 +40,7 @@ Note: You must reload the extension (click the ↻) after every time you update 
 
 3. The page will extend and there will now be an option to allow users to continue to the app. Click on "Go to Crave (unsafe)".
 
-<img src="https://i.ibb.co/9TZ1sFY/Screen-Shot-2020-04-26-at-9-44-22-AM.png" width="400 height="300">
+<img src="https://i.ibb.co/9TZ1sFY/Screen-Shot-2020-04-26-at-9-44-22-AM.png" width="400" height="300">
 
 4. Google will then ask for the user's permission to allow the application access to certain files on their Google account. 
 
