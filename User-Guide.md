@@ -6,7 +6,8 @@
 5. [View Wishlist](#view-wishlist)
 6. [Add an Item](#add-an-item)
 7. [Delete an Item](#delete-an-item)
-8. [Email Wishlist](#email-wishlist)
+8. [Edit an Item](#edit-an-item)
+9. [Email Wishlist](#email-wishlist)
 
 
 ## Installation
@@ -108,23 +109,54 @@ This section briefly goes over the different buttons and features found througho
 9. Submit - This button saves the information and updates the item in your wishlist to reflect any changes made
 
 ## Create a Wishlist
+1. Open up the application and click on "Add to Wishlist/Create Wishlist
+
+<img src="https://i.ibb.co/09xq5Ym/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
+
+2. Enter a name for your wishlist and click create
+
+<img src="https://i.ibb.co/hMh28PB/Screen-Shot-2020-04-26-at-10-13-20-AM.png" width="400" height="300">
+
+3. Your wishlist is now created!
 
 ## View Wishlist
 
 ## Add an Item
 
+Once you find an item you want to add to your list, open the application and simply click on "Add to Wishlist/Create Wishlist" button. The item is now added to your wishlist!
+
+* Note: Make sure that application can "find" the item by making sure the item appears above the "Add to Wishlist/Create Wishlist" button (marked in the yellow box)
+
+<img source="https://i.ibb.co/hZmkg2b/Screen-Shot-2020-04-26-at-11-51-17-AM.png" width="200" height="300">
+
 ## Delete an Item
+
+1. Open the application and click on "View Your Wishlist"
+
+<img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
+
+2. Find the item you want to delete from your wishlist and click on the small x located on the upper right-hand corner of the item's box
+
+<img source="https://i.ibb.co/r6rvC7N/Screen-Shot-2020-04-26-at-11-57-27-AM.png" width="400" height="300">
+
+3. A dialogue window will open up, asking if you are sure you want to delete the item. Click "OK".
+
+<img source="https://i.ibb.co/SPwk5vW/Screen-Shot-2020-04-26-at-11-59-26-AM.png" width="400" height="300">
+
+4. You have successfully deleted the item from your wishlist!
+
+## Edit an Item
 
 ## Email Wishlist
 
+1. Open the application and click on "View Your Wishlist"
 
+<img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
 
+2. Find the item you want to edit and click on the edit button located on the upper left-hand corner of the item's box
 
+<img source="
 
 ***Requirements
-User Guide
-~Step-by-step guide of how to use your program
-(This should be easy for the reader to follow)
-~Include some screen shots.
 ~Security notes, caveats and disclaimers related to usage of your software
 ~A release license or copyright to your work
