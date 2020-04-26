@@ -1,8 +1,12 @@
+# Contact Us
 
+This project was created by the following student from The University of Hawaii at Manoa:
 
+### Jiayu Xu 
+email: _jx2@hawaii.edu_
 
+### Derick Crelencia 
+email: _derickc@hawaii.edu_
 
-***requirements
-Contact Us Page
-~Names of the group members
-~Email contact information (You could skip this if you have any reservations about posting your emails up with the project)
+### Raena Naka
+email: _raena6@hawaii.edu_
