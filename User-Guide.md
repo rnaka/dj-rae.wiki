@@ -84,6 +84,7 @@ This section briefly goes over the different buttons and features found througho
 7. View Item - By clicking on the specific item, users will be able to go directly to the website where they can purchase the item
 
 <img src="https://i.ibb.co/ws7Nj0s/Screen-Shot-2020-04-26-at-10-42-14-AM.png" width="400" height="300">
+
 1. From - The sender's name is entered here
 2. Recipient's Name - The recipient's name is entered here
 3. Recipient's Email - The recipient's email is entered here
@@ -95,6 +96,7 @@ This section briefly goes over the different buttons and features found througho
 9. Exit - This button will exit the email page without making any changes
 
 <img src="https://i.ibb.co/hFwW7Zg/Screen-Shot-2020-04-26-at-10-46-31-AM.png" width ="400" height="300">
+
 1. Exit - This button will exit the edit page without making any changes
 2. Reset Fields - Clears all the fields in the form
 3. URL - the URL where the item can either be found or bought at goes here
