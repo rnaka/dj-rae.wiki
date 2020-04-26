@@ -1,6 +1,4 @@
-# Contact Us
-
-This project was created by the following student from The University of Hawaii at Manoa:
+This project was created by the following student from **The University of Hawaii at Manoa**:
 
 ### Jiayu Xu 
 email: _jx2@hawaii.edu_
