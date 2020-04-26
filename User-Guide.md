@@ -1,6 +1,13 @@
 # Table of Contents
 1. [Installation](#Installation)
 2. [Authentication](#Authentication)
+3. [Navigation] (#)
+4. [Create a Wishlist] (#Create A Wishlist)
+5. [View Wishlist] (#)
+6. [Add an Item] (#)
+7. [Delete an Item] (#)
+8. [Email Wishlist] (#)
+
 
 ## Installation
 
@@ -48,11 +55,71 @@ Note: You must reload the extension (click the ↻) after every time you update 
 
 5. Authentication is complete! After this is completed, you can use crave freely.
 
+## Navigation
 
+This section briefly goes over the different buttons and features found throughout the application.
 
+### Homepage
 
+<img src="https://i.ibb.co/vhYzwMn/Screen-Shot-2020-04-26-at-10-24-46-AM.png" width="200" height="300">
 
+1. Item Detection - Our program will automatically detect the item that you are trying to add to the wishlist. No action necessary.
 
+2. Add to Wishlist/Create Wishlist - As the name implies, this button allows the user to create their wishlist if this is their first time using the application or add the item to their wishlist. 
+
+3. View Your Wishlist - As the name implies, this button allows user to view their current wishlist
+
+4. About Crave - This button will take the user to the "About" page, which describes the app and provides a brief description of how to use the application. 
+
+### Wishlist Page
+
+<img src="https://i.ibb.co/hYTNcGx/Screen-Shot-2020-04-26-at-10-27-27-AM.png" width="400" height="300">
+
+1. Name of the Wishlist - This section will let users see the name of their wishlist
+2. Search Bar - This will allow users to quickly search for a specific item
+3. Sort By - This will allow users to quickly sort their wishlist with the following parameters:
+  a. Date Added (First to Last)
+  b. Date Added (Last to First)
+  c. Price (Low to High)
+  d. Price (High to Low)
+  e. Title, Alphabetically
+
+4. Email List - This will allow users to email their list to another person.
+5. Edit - This button allows the user to manually edit any information regarding an item.
+6. Delete - This button allows the user to delete an item from the wishlist
+7. View Item - By clicking on the specific item, users will be able to go directly to the website where they can purchase the item
+
+<img src="https://i.ibb.co/ws7Nj0s/Screen-Shot-2020-04-26-at-10-42-14-AM.png" width="400" height="300">
+1. From - The sender's name is entered here
+2. Recipient's Name - The recipient's name is entered here
+3. Recipient's Email - The recipient's email is entered here
+4. Select All - this will check all the checkboxes (see checkbox)
+5. Select None - This will uncheck all the checkboxes (see checkbox)
+6. Checkbox - This will allow the users to see which items they are sending to the recipient. They can either check the box to send the item or uncheck the box to make sure the item is not sent to the recipient. 
+7. Item Description - Every item's description will be shown 
+8. Send - This button will send the email to the intended recipient
+9. Exit - This button will exit the email page without making any changes
+
+<img src="https://i.ibb.co/hFwW7Zg/Screen-Shot-2020-04-26-at-10-46-31-AM.png" width ="400" height="300">
+1. Exit - This button will exit the edit page without making any changes
+2. Reset Fields - Clears all the fields in the form
+3. URL - the URL where the item can either be found or bought at goes here
+4. Title - The name of the item goes here
+5. Image - The URL for the item's image can go here
+6. Description - The description of the item goes here
+7. Price - The price of the item goes here (generally without the tax)
+8. Notes - The user may add any notes here
+9. Submit - This button saves the information and updates the item in your wishlist to reflect any changes made
+
+## Create a Wishlist
+
+## View Wishlist
+
+## Add an Item
+
+## Delete an Item
+
+## Email Wishlist
 
 
 
