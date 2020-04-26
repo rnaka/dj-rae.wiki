@@ -6,23 +6,21 @@
 
 2. Open Chrome and go to chrome://extensions/
 
-<img src="url" alt="alt text" width="whatever" height="whatever">
+<img src="https://i.ibb.co/23fKZJL/Screen-Shot-2020-04-26-at-9-23-48-AM.png" alt="alt text" width="400" height="300">
 
 3. Turn on Developer Mode in the top right-hand corner
 
-<img src="url" alt="alt text" width="whatever" height="whatever">
+<img src="https://i.ibb.co/fFNKgRL/Screen-Shot-2020-04-26-at-9-24-21-AM.png" alt="alt text" width="400" height="300">
 
 4. click Load unpacked
 
-<img src="url" alt="alt text" width="whatever" height="whatever">
+<img src="https://i.ibb.co/y4Kz6J4/Screen-Shot-2020-04-26-at-9-25-11-AM.png" alt="alt text" width="400" height="300">
 
 5. select the repo directory
 
-<img src="url" alt="alt text" width="whatever" height="whatever">
-
 6. Your extension should show up and it has been successfully installed.
 
-<img src="url" alt="alt text" width="whatever" height="whatever">
+<img src="https://i.ibb.co/d0QY7HR/Screen-Shot-2020-04-26-at-9-25-45-AM.png" alt="alt text" width="400" height="300">
 
 Note: You must reload the extension (click the ↻) after every time you update the code.
 
