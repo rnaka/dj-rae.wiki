@@ -36,6 +36,8 @@
 
 Note: You must reload the extension (click the ↻) after every time you update the code.
 
+[Back To Top](#Table-Of_Contents)
+
 ## Authentication
 
 1. When using crave for the first time, a Google Authentication page will pop up that will require you to log in to your google account.
