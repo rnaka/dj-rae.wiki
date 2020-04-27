@@ -130,7 +130,7 @@ This section briefly goes over the different buttons and features found througho
 ## View Wishlist
 Open the application and simply click on "View Wishlist." Your current wishlist will automatically pull up. 
 
-<img src="https://i.ibb.co/0tCrHF3/Screen-Shot-2020-04-26-at-5-30-27-PM.png" width="400" height="300">
+<img src="https://i.ibb.co/0tCrHF3/Screen-Shot-2020-04-26-at-5-30-27-PM.png" width="200" height="300">
 
 [Back To Top](#Table-Of-Contents)
 
@@ -190,6 +190,10 @@ Once you find an item you want to add to your list, open the application and sim
 
 [Back To Top](#Table-Of-Contents)
 
-***Requirements
-~Security notes, caveats and disclaimers related to usage of your software
-~A release license or copyright to your work
+## Notes
+
+###Security notes, caveats, and disclaimers
+
+
+## Copyright
+(release license or copyright to work)
