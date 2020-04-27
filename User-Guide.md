@@ -200,6 +200,10 @@ Once you find an item you want to add to your list, open the application and sim
 
 2. This application requires users to login using their Google account. However, if the user has logged onto the Chrome Browser, the application will continue to run without needing to have the user login. As a group, we have decided this would be the best route since the application would not have the need to store usernames and passwords, but rather call upon Google to do the sign-in process for us. The best solution to this would be for users to log out after each session if they do not want others to view their wishlist. As we thought that most people using this application will only use it on their own personal computers, we decided to continue with this flaw due to time constraints. If we decide to continue working on the application, this will be one of the things we will work on to make our application more secure.
 
+3. As stated above, the application is linked to your Google account. Please make sure you are reading the permissions page from Google as these are the items that the application may access while you use the application.
+
+4. This application takes information from the webpage the user is viewing only when the user opens the application. While the application is "closed", the application will not take any information from the websites the user is actively viewing. 
+
 ## Copyright
 
 Copyright © 2020 by Jiayu X., Derick C., and Raena N. 
