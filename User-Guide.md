@@ -8,6 +8,8 @@
 7. [Delete an Item](#delete-an-item)
 8. [Edit an Item](#edit-an-item)
 9. [Email Wishlist](#email-wishlist)
+10. [Notes](#notes)
+11. [Copyright](#copyright)
 
 
 ## Installation
@@ -44,7 +46,7 @@ Note: You must reload the extension (click the ↻) after every time you update 
 
 <img src="https://i.ibb.co/KDypL9r/Screen-Shot-2020-04-26-at-9-52-04-AM.png" width="200" height="300">
 
-2. After logging in to your Google account, an alert will pop up warning the user that the app isn't verified. (See Security Notes for details). Click on "Advanced".
+2. After logging in to your Google account, an alert will pop up warning the user that the app isn't verified. (See Security Notes 1 for details). Click on "Advanced".
 
 <img src="https://i.ibb.co/ZM5wy53/Screen-Shot-2020-04-26-at-9-44-14-AM.png" width="400" height="300">
 
@@ -192,8 +194,14 @@ Once you find an item you want to add to your list, open the application and sim
 
 ## Notes
 
-###Security notes, caveats, and disclaimers
+### Security notes, caveats, and disclaimers
 
+1. Google requires users to pay for the verification of applications using Chrome's OAuth. Because this was simply a school project, our group has decided not to pay for the verification process of this application. This results in the alert that the application is not verified, thus we must ask users to bypass the alert in order to use the application. If we do decide to pay for the verification process, then we will update our wiki page as such to alert users of the change. 
+
+2. This application requires users to login using their Google account. However, if the user has logged onto the Chrome Browser, the application will continue to run without needing to have the user login. As a group, we have decided this would be the best route since the application would not have the need to store usernames and passwords, but rather call upon Google to do the sign-in process for us. The best solution to this would be for users to log out after each session if they do not want others to view their wishlist. As we thought that most people using this application will only use it on their own personal computers, we decided to continue with this flaw due to time constraints. If we decide to continue working on the application, this will be one of the things we will work on to make our application more secure.
 
 ## Copyright
-(release license or copyright to work)
+
+Copyright © 2020 by Jiayu X., Derick C., and Raena N. 
+
+Some rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without giving credit to those mentioned above. If minor altercations are made to the code for the application, credit must still be listed to give credit to the individuals listed above. This code could be used potentially as a basis for one's own code without having to give credit as long as one changes at least 50% of the code or takes only snippets of code that equals to less than 40% of the original code.
