@@ -130,7 +130,7 @@ This section briefly goes over the different buttons and features found througho
 ## View Wishlist
 Open the application and simply click on "View Wishlist." Your current wishlist will automatically pull up. 
 
-<img source="https://i.ibb.co/0tCrHF3/Screen-Shot-2020-04-26-at-5-30-27-PM.png" width="400" height="300">
+<img src="https://i.ibb.co/0tCrHF3/Screen-Shot-2020-04-26-at-5-30-27-PM.png" width="400" height="300">
 
 [Back To Top](#Table-Of-Contents)
 
@@ -140,7 +140,7 @@ Once you find an item you want to add to your list, open the application and sim
 
 * Note: Make sure that application can "find" the item by making sure the item appears above the "Add to Wishlist/Create Wishlist" button (marked in the yellow box)
 
-<img source="https://i.ibb.co/hZmkg2b/Screen-Shot-2020-04-26-at-11-51-17-AM.png" width="200" height="300">
+<img src="https://i.ibb.co/hZmkg2b/Screen-Shot-2020-04-26-at-11-51-17-AM.png" width="200" height="300">
 
 [Back To Top](#Table-Of-Contents)
 
@@ -148,15 +148,15 @@ Once you find an item you want to add to your list, open the application and sim
 
 1. Open the application and click on "View Your Wishlist"
 
-<img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
+<img src="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
 
 2. Find the item you want to delete from your wishlist and click on the small x located on the upper right-hand corner of the item's box
 
-<img source="https://i.ibb.co/r6rvC7N/Screen-Shot-2020-04-26-at-11-57-27-AM.png" width="400" height="300">
+<img src="https://i.ibb.co/r6rvC7N/Screen-Shot-2020-04-26-at-11-57-27-AM.png" width="400" height="300">
 
 3. A dialogue window will open up, asking if you are sure you want to delete the item. Click "OK".
 
-<img source="https://i.ibb.co/SPwk5vW/Screen-Shot-2020-04-26-at-11-59-26-AM.png" width="400" height="300">
+<img src="https://i.ibb.co/SPwk5vW/Screen-Shot-2020-04-26-at-11-59-26-AM.png" width="400" height="300">
 
 4. You have successfully deleted the item from your wishlist!
 
@@ -166,11 +166,11 @@ Once you find an item you want to add to your list, open the application and sim
 
 1. Open the application and click on "View Your Wishlist"
 
-<img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
+<img src="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
 
 2. Find the item you want to edit and click on the edit button located on the upper left-hand corner of the item's box.
 
-<img source="https://i.ibb.co/sJ6DStn/Screen-Shot-2020-04-26-at-12-02-48-PM.png" width="400" height="300">
+<img src="https://i.ibb.co/sJ6DStn/Screen-Shot-2020-04-26-at-12-02-48-PM.png" width="400" height="300">
 
 3. Make any changes you wish and click submit. The updated information will show up on your wishlist. (See [Navigation](#Navigation) for more details.)
 
@@ -180,11 +180,11 @@ Once you find an item you want to add to your list, open the application and sim
 
 1. Open the application and click on "View Your Wishlist"
 
-<img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
+<img src="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
 
 2. Click on the email list located on the upper right hand of the screen. 
 
-<img source="https://i.ibb.co/QMk6FWg/Screen-Shot-2020-04-26-at-5-33-33-PM.png" width="400" height="300">
+<img src="https://i.ibb.co/QMk6FWg/Screen-Shot-2020-04-26-at-5-33-33-PM.png" width="400" height="300">
 
 3. Enter your name, the recipient's name, the recipient's email, and check off any item you want to send to the recipient. Once completed, just press send and the email will be sent out. (See [Navigation](#navigation) for more details.)
 
