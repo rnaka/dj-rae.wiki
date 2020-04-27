@@ -36,7 +36,7 @@
 
 Note: You must reload the extension (click the ↻) after every time you update the code.
 
-[Back To Top](#Table-Of_Contents)
+[Back To Top](#Table-Of-Contents)
 
 ## Authentication
 
