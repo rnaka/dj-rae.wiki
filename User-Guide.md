@@ -58,7 +58,7 @@ Note: You must reload the extension (click the ↻) every time the code is alter
 
 <img src="https://i.ibb.co/XtP76sz/Screen-Shot-2020-04-26-at-9-44-30-AM.png" width="400" height="300">
 
-5. Authentication is complete! After this is completed, you can use crave freely.
+5. Authentication is complete! After this is completed, you can use Crave freely.
 
 [Back To Top](#Table-Of-Contents)
 
@@ -140,7 +140,9 @@ Open the application and simply click on "View Wishlist." Your current wishlist 
 
 Once you find an item you want to add to your list, open the application and simply click on "Add to Wishlist/Create Wishlist" button. The item is now added to your wishlist!
 
-* Note: Make sure that application can "find" the item by making sure the item appears above the "Add to Wishlist/Create Wishlist" button (marked in the yellow box)
+* Note 1: Make sure that application can "find" the item by making sure the item appears above the "Add to Wishlist/Create Wishlist" button (marked in the yellow box)
+
+*Note 2: Remember that the item can be edited after being added to the wishlist if the item name isn't what you want.
 
 <img src="https://i.ibb.co/hZmkg2b/Screen-Shot-2020-04-26-at-11-51-17-AM.png" width="200" height="300">
 
@@ -152,7 +154,7 @@ Once you find an item you want to add to your list, open the application and sim
 
 <img src="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
 
-2. Find the item you want to delete from your wishlist and click on the small x located on the upper right-hand corner of the item's box
+2. Find the item you want to delete from your wishlist and click on the small "x" located on the upper right-hand corner of the item's box
 
 <img src="https://i.ibb.co/r6rvC7N/Screen-Shot-2020-04-26-at-11-57-27-AM.png" width="400" height="300">
 
