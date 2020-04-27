@@ -167,13 +167,14 @@ Once you find an item you want to add to your list, open the application and sim
 1. Open the application and click on "View Your Wishlist"
 
 <img source="https://i.ibb.co/sCqwBgY/Screen-Shot-2020-04-26-at-8-55-19-AM.png" width="200" height="300">
-[Back To Top](#Table-Of-Contents)
 
 2. Find the item you want to edit and click on the edit button located on the upper left-hand corner of the item's box.
 
 <img source="https://i.ibb.co/sJ6DStn/Screen-Shot-2020-04-26-at-12-02-48-PM.png" width="400" height="300">
 
 3. Make any changes you wish and click submit. The updated information will show up on your wishlist. (See [Navigation](#Navigation) for more details.)
+
+[Back To Top](#Table-Of-Contents)
 
 ## Email Wishlist
 
