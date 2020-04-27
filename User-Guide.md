@@ -26,27 +26,27 @@
 
 <img src="https://i.ibb.co/fFNKgRL/Screen-Shot-2020-04-26-at-9-24-21-AM.png" alt="alt text" width="400" height="300">
 
-4. click Load unpacked
+4. Click "Load unpacked"
 
 <img src="https://i.ibb.co/y4Kz6J4/Screen-Shot-2020-04-26-at-9-25-11-AM.png" alt="alt text" width="400" height="300">
 
-5. select the repo directory
+5. Select the repo file you saved from step 1.
 
 6. Your extension should show up and it has been successfully installed.
 
 <img src="https://i.ibb.co/d0QY7HR/Screen-Shot-2020-04-26-at-9-25-45-AM.png" alt="alt text" width="400" height="300">
 
-Note: You must reload the extension (click the ↻) after every time you update the code.
+Note: You must reload the extension (click the ↻) every time the code is altered.
 
 [Back To Top](#Table-Of-Contents)
 
 ## Authentication
 
-1. When using crave for the first time, a Google Authentication page will pop up that will require you to log in to your google account.
+1. When using crave for the first time, a Google Authentication page will pop up that will require you to log in to a google account.
 
 <img src="https://i.ibb.co/KDypL9r/Screen-Shot-2020-04-26-at-9-52-04-AM.png" width="200" height="300">
 
-2. After logging in to your Google account, an alert will pop up warning the user that the app isn't verified. (See Security Notes 1 for details). Click on "Advanced".
+2. After logging in to a Google account, an alert will pop up warning the user that the app isn't verified. (See [Security Notes 1](#notes) for details). Click on "Advanced".
 
 <img src="https://i.ibb.co/ZM5wy53/Screen-Shot-2020-04-26-at-9-44-14-AM.png" width="400" height="300">
 
